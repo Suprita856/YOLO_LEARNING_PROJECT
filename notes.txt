@@ -1,0 +1,7 @@
+YOLOv7 uses YAML files for configuration.
+
+data.yaml → dataset details  
+hyp.yaml → training parameters  
+yolov7.yaml → model structure  
+
+detect.py is used for object detection.
